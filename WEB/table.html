@@ -1,0 +1,520 @@
+<html>
+<head>
+   <title>Создание таблицы</title>
+</head>
+<style type="text/css">
+	 header {
+            text-align: center;
+            border-bottom: 3px solid var(--primary);
+            padding-bottom: 15px;
+            margin-bottom: 20px;
+        }
+	
+
+
+
+</style>
+
+<body>
+  
+  <table border="10">
+   <tr>
+    <td>Ячейка 1</td>
+    <td>Ячейка 2</td>
+    <td>Ячейка 3</td>
+   </tr>
+   <tr>
+    <td>Ячейка 4</td>
+    <td>Ячейка 5</td>
+    <td>Ячейка 6</td>
+   </tr>
+  </table>
+  <p> -Атрибут border отвечает за размеры рамки вокруг таблицы. Если его не указывать, то таблица будет без рамки и визуально не будет таблицей </p>
+
+<table width="100" height="100" border="1">
+  <tr>
+    <td>Ячейка 1</td>
+    <td>Ячейка 2</td>
+    <td>Ячейка 3</td>
+  </tr>
+  <tr>
+    <td>Ячейка 4</td>
+    <td>Ячейка 5</td>
+    <td>Ячейка 6</td>
+  </tr>
+</table>
+<p> -Кроме размеров самой таблицы можно указать ширину и высоту ячейки таблицы </p>
+
+<table border="1">
+  <tr>
+    <td width="100" height="100" align="right">Ячейка 1</td>
+    <td>Ячейка 2</td>
+    <td>Ячейка 3</td>
+  </tr>
+  <tr>
+    <td>Ячейка 4</td>
+    <td>Ячейка 5</td>
+    <td>Ячейка 6</td>
+  </tr>
+</table>
+<p> -указывая размер одной ячейки наследуються другими ячейками - по горизонтали и вертикали. </p>
+
+<table border="1">
+   <caption>Название таблицы</caption>
+   <tr>
+    <td>Ячейка 1</td>
+    <td>Ячейка 2</td>
+    <td>Ячейка 3</td>
+   </tr>
+   <tr>
+    <td>Ячейка 4</td>
+    <td>Ячейка 5</td>
+    <td>Ячейка 6</td>
+   </tr>
+</table>
+<p> -Кроме того можно указать загаловки строк и столбцов.
+Для этого есть похожий тегу "td" парный тег "th". Он является как бы тегом ячейки заголовка</p>
+
+
+<table border="1">
+   <caption>Название таблицы</caption>
+   <tr>
+    <th>Ячейка 1</th>
+    <td>Ячейка 2</td>
+    <td>Ячейка 3</td>
+   </tr>
+   <tr>
+    <th>Ячейка 4</th>
+    <td>Ячейка 5</td>
+    <td>Ячейка 6</td>
+   </tr>
+</table>
+<p> -Как видно из примера, тег "th" выделяет текст жирным начертанием.</p>
+
+
+<table border="1">
+  <tr>
+    <td colspan="2">Ячейка 1 и ячейка 2</td>
+    
+    <td>Ячейка 3</td>
+  </tr>
+  <tr>
+    <td>Ячейка 4</td>
+    <td>Ячейка 5</td>
+    <td>Ячейка 6</td>
+  </tr>
+</table>
+<p> -Для объединения ячеек в таблице, у тега "td" есть два атрибута. Это colspan и rowspan.</p>
+
+
+<table border="1">
+<tr>
+    <td rowspan="2">Ячейка 1 и ячейка 4</td>
+    <td>Ячейка 2</td>
+<td>Ячейка 3</td>
+   </tr>
+<tr>
+   
+    <td>Ячейка 5</td>
+    <td>Ячейка 6</td>
+   </tr>
+</table>
+<p> -Результат объединения ячеек по вертикали</p>
+
+<table border="1"background="image/db.jpg">
+   <tr>
+    <td>Ячейка 1</td>
+    <td>Ячейка 2</td>
+    <td>Ячейка 3</td>
+   </tr>
+   <tr>
+    <td>Ячейка 4</td>
+    <td>Ячейка 5</td>
+    <td>Ячейка 6</td>
+   </tr>
+  </table>
+<p> -Кроме изображения можно использовать любой цвет для фона. Для этого существует атрибут bgcolor.<br>
+-Кроме фонового цвета можно указать цвет рамки таблицы. Для этого используется атрибут bordercolor.</p>
+	<h2> Задание 1 </h2>
+
+
+<table border="1">
+  <caption>Ведомость посещаемости группы</caption>
+  <thead>
+    <tr>
+      <th>№</th>
+      <th width="250">ФИО ученика</th>
+      <th>01.02</th>
+      <th>02.02</th>
+      <th>03.02</th>
+      <th>04.02</th>
+      <th>05.02</th>
+    </tr>
+  </thead>
+  <tbody>
+    
+    <tr><td>1</td><td>Александров А.</td><td>+</td><td>+</td><td>+</td><td>+</td><td>+</td></tr>
+    <tr><td>2</td><td>Борисов Б.</td><td>+</td><td>нб</td><td>+</td><td>+</td><td>+</td></tr>
+    <tr><td>3</td><td>Камчыбеков В.</td><td>+</td><td>+</td><td>+</td><td>+</td><td>+</td></tr>
+    <tr><td>4</td><td>Григорьев Г.</td><td>+</td><td>+</td><td>+</td><td>+</td><td>+</td></tr>
+    <tr><td>5</td><td>Аралбаев Д.</td><td>нб</td><td>нб</td><td>+</td><td>+</td><td>+</td></tr>
+    <tr><td>6</td><td>Егоров Е.</td><td>+</td><td>+</td><td>+</td><td>+</td><td>+</td></tr>
+    <tr><td>7</td><td>Тойчубеков Ж.</td><td>+</td><td>+</td><td>+</td><td>+</td><td>+</td></tr>
+    <tr><td>8</td><td>Зиновьев З.</td><td>+</td><td>+</td><td>+</td><td>+</td><td>+</td></tr>
+    <tr><td>9</td><td>Асанов И.</td><td>+</td><td>+</td><td>+</td><td>+</td><td>+</td></tr>
+    <tr><td>10</td><td>Кузнецов К.</td><td>+</td><td>+</td><td>+</td><td>+</td><td>+</td></tr>
+    <tr><td>11</td><td>Бекешов Л.</td><td>+</td><td>+</td><td>+</td><td>+</td><td>+</td></tr>
+    <tr><td>12</td><td>Михайлов М.</td><td>+</td><td>+</td><td>+</td><td>+</td><td>+</td></tr>
+    <tr><td>13</td><td>Амантурович Н.</td><td>+</td><td>+</td><td>+</td><td>+</td><td>+</td></tr>
+    <tr><td>14</td><td>Олегов О.</td><td>+</td><td>+</td><td>+</td><td>+</td><td>+</td></tr>
+    <tr><td>15</td><td>Молдобасанов П.</td><td>+</td><td>+</td><td>+</td><td>+</td><td>+</td></tr>
+    <tr><td>16</td><td>Русланов Р.</td><td>+</td><td>+</td><td>+</td><td>+</td><td>+</td></tr>
+    <tr><td>17</td><td>Доолотов С.</td><td>+</td><td>+</td><td>+</td><td>+</td><td>+</td></tr>
+    <tr><td>18</td><td>Тихонов Т.</td><td>+</td><td>+</td><td>+</td><td>+</td><td>+</td></tr>
+    <tr><td>19</td><td>Ульянов У.</td><td>+</td><td>+</td><td>+</td><td>+</td><td>+</td></tr>
+    <tr><td>20</td><td>Федоров Ф.</td><td>+</td><td>+</td><td>+</td><td>+</td><td>+</td></tr>
+  </tbody>
+</table>
+
+
+
+<table border="1" width="80%">
+  <caption>Дневник</caption>
+  <thead>
+    <tr bgcolor="#eeeeee">
+      <th>День недели</th>
+      <th>Список предметов</th>
+      <th>Домашнее задание</th>
+      <th>Оценка</th>
+    </tr>
+  </thead>
+  <tbody>
+    
+    <tr>
+      <td rowspan="5" align="center" bgcolor="#f9f9f9"><b>Понедельник</b></td>
+      <td>Математика</td>
+      <td>стр. 10 №1, 2, 3</td>
+      <td align="center">5</td>
+    </tr>
+    <tr>
+      <td>Русский язык</td>
+      <td>Упр. 154 (письменно)</td>
+      <td align="center">4</td>
+    </tr>
+    <tr>
+      <td>Литература</td>
+      <td>Читать главу 2</td>
+      <td align="center"></td>
+    </tr>
+    <tr>
+      <td>История</td>
+      <td>Параграф 5, конспект</td>
+      <td align="center">5</td>
+    </tr>
+    <tr>
+      <td>Физкультура</td>
+      <td>Принести форму</td>
+      <td align="center"></td>
+    </tr>
+
+    
+    <tr>
+      <td rowspan="5" align="center" bgcolor="#f9f9f9"><b>Вторник</b></td>
+      <td>Английский яз.</td>
+      <td>Learn new words</td>
+      <td align="center">5</td>
+    </tr>
+    <tr>
+      <td>География</td>
+      <td>Контурные карты</td>
+      <td align="center">4</td>
+    </tr>
+    <tr>
+      <td>Биология</td>
+      <td>Подготовка к тесту</td>
+      <td align="center"></td>
+    </tr>
+    <tr>
+      <td>Физика</td>
+      <td>Задача №45.2</td>
+      <td align="center">3</td>
+    </tr>
+    <tr>
+      <td>Химия</td>
+      <td>Таблица реакций</td>
+      <td align="center">5</td>
+    </tr>
+
+    <tr>
+      <td rowspan="5" align="center" bgcolor="#f9f9f9"><b>Среда</b></td>
+      <td>Математика</td>
+      <td>стр. 10 №1, 2, 3</td>
+      <td align="center">5</td>
+    </tr>
+    <tr>
+      <td>Русский язык</td>
+      <td>Упр. 154 (письменно)</td>
+      <td align="center">4</td>
+    </tr>
+    <tr>
+      <td>Литература</td>
+      <td>Читать главу 2</td>
+      <td align="center"></td>
+    </tr>
+    <tr>
+      <td>История</td>
+      <td>Параграф 5, конспект</td>
+      <td align="center">5</td>
+    </tr>
+    <tr>
+      <td>Физкультура</td>
+      <td>Принести форму</td>
+      <td align="center"></td>
+    </tr>
+
+    <tr>
+      <td rowspan="5" align="center" bgcolor="#f9f9f9"><b>Четверг</b></td>
+      <td>Математика</td>
+      <td>стр. 10 №1, 2, 3</td>
+      <td align="center">5</td>
+    </tr>
+    <tr>
+      <td>Русский язык</td>
+      <td>Упр. 154 (письменно)</td>
+      <td align="center">4</td>
+    </tr>
+    <tr>
+      <td>Литература</td>
+      <td>Читать главу 2</td>
+      <td align="center"></td>
+    </tr>
+    <tr>
+      <td>История</td>
+      <td>Параграф 5, конспект</td>
+      <td align="center">5</td>
+    </tr>
+    <tr>
+      <td>Физкультура</td>
+      <td>Принести форму</td>
+      <td align="center"></td>
+    </tr>
+
+    <tr>
+      <td rowspan="5" align="center" bgcolor="#f9f9f9"><b>Пятница</b></td>
+      <td>Математика</td>
+      <td>стр. 10 №1, 2, 3</td>
+      <td align="center">5</td>
+    </tr>
+    <tr>
+      <td>Русский язык</td>
+      <td>Упр. 154 (письменно)</td>
+      <td align="center">4</td>
+    </tr>
+    <tr>
+      <td>Литература</td>
+      <td>Читать главу 2</td>
+      <td align="center"></td>
+    </tr>
+    <tr>
+      <td>История</td>
+      <td>Параграф 5, конспект</td>
+      <td align="center">5</td>
+    </tr>
+    <tr>
+      <td>Физкультура</td>
+      <td>Принести форму</td>
+      <td align="center"></td>
+    </tr>
+  </tbody>
+</table>
+
+<h2> Задание 2 </h2>
+<table border="1" width="100%">
+  <caption>Расписание занятий группы колледжа</caption>
+  <thead>
+    <tr bgcolor="#eeeeee">
+      <th>День</th>
+      <th>Время</th>
+      <th>Дисциплина</th>
+      <th>Преподаватель</th>
+      <th>Тип</th>
+      <th>Ауд.</th>
+      <th>Оценка</th>
+    </tr>
+  </thead>
+  
+  <tbody>
+    
+    <tr>
+      <td rowspan="4" align="center" ><b>ПН</b></td>
+      <td>09:30</td>
+      <td colspan="2" align="center">Основы алгоритмизации (Общая пара)</td>
+      <td>Лекция</td>
+      <td>101 ауд</td>
+      <td>5</td>
+    </tr>
+    <tr>
+      <td>11:05</td>
+      <td>Информатика</td>
+      <td>Иванов И.И.</td>
+      <td>Практика</td>
+      <td>205 ауд</td>
+      <td>4</td>
+    </tr>
+    <tr>
+      <td>13:10</td>
+      <td>Физкультура</td>
+      <td>Смирнов А.П.</td>
+      <td>Спортзал</td>
+      <td>ДСК</td>
+      <td>5</td>
+    </tr>
+    <tr>
+      <td>14:45</td>
+      <td>История Кыргызстана</td>
+      <td>Сидоров С.С.</td>
+      <td>Лекция</td>
+      <td>310 ауд</td>
+      <td></td>
+    </tr>
+
+    
+    <tr>
+      <td rowspan="4" align="center"><b>ВТ</b></td>
+      <td>09:30</td>
+      <td rowspan="2" align="center">Проф. Математика (Двойная пара)</td>
+      <td rowspan="2">Петрова А.А.</td>
+      <td>Лекция</td>
+      <td>302 ауд</td>
+      <td>5</td>
+    </tr>
+    <tr>
+      <td>11:05</td>
+      <td>Практика</td>
+      <td>302 ауд</td>
+      <td>4</td>
+    </tr>
+    <tr>
+      <td>13:10</td>
+      <td>🇬🇧 Английский яз.</td>
+      <td>Мисс Рашида</td>
+      <td>Практика</td>
+      <td>102 ауд</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>14:45</td>
+      <td>Философия</td>
+      <td>Михайлов М.М.</td>
+      <td>Лекция</td>
+      <td>404 ауд</td>
+      <td>5</td>
+    </tr>
+
+    
+    <tr>
+      <td rowspan="4" align="center" bgcolor="#f9f9f9"><b>СР</b></td>
+      <td>09:30</td>
+      <td>Программирование</td>
+      <td>Ульянов Р.О.</td>
+      <td>Практика</td>
+      <td>208 ауд</td>
+      <td>4</td>
+    </tr>
+    <tr>
+      <td>11:05</td>
+      <td>Программирование</td>
+      <td>Ульянов Р.О.</td>
+      <td>Практика</td>
+      <td>208 ауд</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>13:10</td>
+      <td>Сети и системы</td>
+      <td>Николаев Н.Н.</td>
+      <td>Лекция</td>
+      <td>201 ауд</td>
+      <td>5</td>
+    </tr>
+    <tr>
+      <td>14:45</td>
+      <td colspan="3" align="center">Учебная практика</td>
+      <td>Ц-1</td>
+      <td>Зачет</td>
+    </tr>
+
+   
+    <tr>
+      <td rowspan="3" align="center" bgcolor="#f9f9f9"><b>ЧТ</b></td>
+      <td>09:30</td>
+      <td>Литература</td>
+      <td>Борисова Е.В.</td>
+      <td>Семинар</td>
+      <td>105 ауд</td>
+      <td>5</td>
+    </tr>
+    <tr>
+      <td>11:05</td>
+      <td>Геометрия</td>
+      <td>Петрова А.А.</td>
+      <td>Практика</td>
+      <td>302 ауд</td>
+      <td>3</td>
+    </tr>
+    <tr>
+      <td>13:10</td>
+      <td>ОС</td>
+      <td>Григорьев Г.Г.</td>
+      <td>Лекция</td>
+      <td>13 ауд</td>
+      <td></td>
+    </tr>
+
+   
+    <tr>
+      <td rowspan="4" align="center" bgcolor="#f9f9f9"><b>ПТ</b></td>
+      <td>09:30</td>
+      <td>Электротехника</td>
+      <td>Вольтов А.М.</td>
+      <td>Лекция</td>
+      <td>110 ауд</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>11:05</td>
+      <td>Электротехника</td>
+      <td>Вольтов А.М.</td>
+      <td>Лабораторная</td>
+      <td>112 ауд</td>
+      <td>5</td>
+    </tr>
+    <tr>
+      <td>13:10</td>
+      <td>География</td>
+      <td>Мирный А.Б.</td>
+      <td>Практика</td>
+      <td>303 ауд</td>
+      <td>4</td>
+    </tr>
+    <tr>
+      <td>14:45</td>
+      <td colspan="4" align="center">Классный час / Собрание</td>
+      <td>5</td>
+      <td>—</td>
+    </tr>
+  </tbody>
+
+  <tfoot>
+    <tr bgcolor="#f0f0f0">
+      <td colspan="7" align="center"><b>Подпись куратора: ____________________ (М.В. Соколов)</b></td>
+    </tr>
+  </tfoot>
+</table>
+
+
+
+
+</body>
+</html>
+
